@@ -1,0 +1,27 @@
+body{
+    background-image:url(./backgroundgif.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+img{
+    width: 300px;
+    border-radius: 5%;
+}
+.container{
+    display:flex;
+    justify-content: center;
+    margin-top: 200px;
+}
+.cake{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display:block;
+    color: blueviolet;
+    justify-content: space-between;
+}
+h3{
+    margin-top: 60px;
+}
+p{
+    color: cornflowerblue;
+    font-weight: bold
+}
